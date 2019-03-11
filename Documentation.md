@@ -1,0 +1,1 @@
+For documentation, please see the [Shotgun Developer Site](http://developer.shotgunsoftware.com/tk-framework-adobe).
