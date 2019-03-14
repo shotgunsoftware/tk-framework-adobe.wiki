@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Added placeholder dev documentation.
 
-# v0.1.1
-**2019-Mar-14**
-
-Added placeholder dev documentation.
-
 # v1.0.0
 **2019-Mar-14**
 
