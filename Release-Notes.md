@@ -13,8 +13,6 @@ Added placeholder dev documentation.
 
 Initial 1.x release of the adobe framework.
 
-# v0.1.0
-Initial Release of the Adobe Framework.
 
 
 
