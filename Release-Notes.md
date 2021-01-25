@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.1.2
 **2020-Jan-25**
 
-Switches from using the support email alias to pointing to the support site
+Updates the requests module.
 
 # v1.1.1
 **2020-Dec-8**
