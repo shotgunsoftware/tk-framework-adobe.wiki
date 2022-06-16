@@ -5,6 +5,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.1.6
+**2022-Jun-16**
+
+Added a method to export the document as an image
+
 # v1.1.5
 **2022-Mar-28**
 
