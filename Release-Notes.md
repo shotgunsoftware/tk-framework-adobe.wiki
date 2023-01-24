@@ -5,6 +5,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.1.7
+**2023-Jan-24**
+
+Change the color of the ShotGrid hyperlinks to be contrasted enough with the background.
+
 # v1.1.6
 **2022-Jun-16**
 
