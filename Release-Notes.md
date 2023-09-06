@@ -5,6 +5,12 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.1.9
+**2023-Sep-6**
+
+- Bump certifi from 2022.12.7 to 2023.7.22
+- Bump requests from 2.25.0 to 2.31.0
+
 # v1.1.8
 **2023-Apr-27**
 
