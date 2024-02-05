@@ -5,6 +5,12 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.1.10
+**2023-Feb-6**
+
+- Internal documentation changes
+- Upgrade urllib3 to 2.1.0
+
 # v1.1.9
 **2023-Sep-6**
 
