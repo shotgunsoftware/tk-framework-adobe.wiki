@@ -5,6 +5,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.2.0
+**2024-Mar-26**
+
+Rebranding component for Flow Production Tracking
+
 # v1.1.10
 **2023-Feb-6**
 
