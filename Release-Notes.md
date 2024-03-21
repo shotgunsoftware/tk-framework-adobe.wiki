@@ -5,6 +5,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.2.1
+**2024-Mar-26**
+
+Fix signing issue
+
 # v1.2.0
 **2024-Mar-26**
 
