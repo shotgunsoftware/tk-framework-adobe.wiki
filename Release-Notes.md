@@ -5,6 +5,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.2.2
+**2024-May-9**
+
+Update idna to 3.7
+
 # v1.2.1
 **2024-Mar-26**
 
