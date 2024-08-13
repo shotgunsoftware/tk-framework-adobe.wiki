@@ -5,6 +5,14 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.2.3
+**2024-Aug-13**
+
+- Update requests to 2.32.2 because 2.32.0 was yanked.
+- Separate Bundles.
+- Remove CC from product name as far as possible.
+- Update certifi to 2024.7.4
+
 # v1.2.2
 **2024-May-9**
 
