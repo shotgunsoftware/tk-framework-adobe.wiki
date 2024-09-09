@@ -5,6 +5,12 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.2.4
+**2024-Sep-9**
+
+- import six replaced by sgutils for ensure_* funcs
+- Add Python 3.11 modules
+
 # v1.2.3
 **2024-Aug-13**
 
