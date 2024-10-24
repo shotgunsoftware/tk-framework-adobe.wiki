@@ -8,7 +8,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.2.5
 **2024-Oct-24**
 
-- New env variable `socketioServerOptions` allows us to initialize the Node server with a higher `pingTimeout`, this defines how often the server sends a "ping" to the client to check that the connection is still active
+- New env variable `SHOTGUN_ADOBE_SERVER_PING_TIMEOUT` allows us to initialize the Node server with a higher `pingTimeout`, this defines how often the server sends a "ping" to the client to check that the connection is still active
 
 # v1.2.4
 **2024-Sep-9**
