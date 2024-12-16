@@ -5,6 +5,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.2.7
+**2024-Dec-2**
+
+The Panel JS closes correctly after the Manager JS is closed.
+
 # v1.2.6
 **2024-Dec-2**
 
