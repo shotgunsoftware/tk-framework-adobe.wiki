@@ -5,6 +5,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.2.9
+**2025-Feb-19**
+
+- Certifi upgraded to 2024.12.14.
+
 # v1.2.8
 **2025-Feb-6**
 
