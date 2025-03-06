@@ -5,6 +5,12 @@ questions about a particular release, don't hesitate to contact our support team
 
 # Release Notes
 
+# v1.2.10
+**2025-Mar-6**
+
+- Hook for socketIO prepare_http_session.
+- Env var to enable proxy.
+
 # v1.2.9
 **2025-Feb-19**
 
